@@ -1,0 +1,34 @@
+[gd_scene load_steps=7 format=3 uid="uid://bd7sfcguco5w0"]
+
+[ext_resource type="Script" uid="uid://bsx0hnbhmhbw6" path="res://ship_node.gd" id="1_vbpyf"]
+[ext_resource type="Texture2D" uid="uid://bj25ygg4dphe3" path="res://Assets/BETArocket3.png" id="2_vbpyf"]
+
+[sub_resource type="Animation" id="Animation_3a2p5"]
+length = 0.001
+
+[sub_resource type="Animation" id="Animation_yhbkl"]
+resource_name = "Stop"
+
+[sub_resource type="Animation" id="Animation_5v3vw"]
+resource_name = "fire"
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_yhbkl"]
+_data = {
+&"RESET": SubResource("Animation_3a2p5"),
+&"Stop": SubResource("Animation_yhbkl"),
+&"fire": SubResource("Animation_5v3vw")
+}
+
+[node name="ShipNode" type="Node2D"]
+script = ExtResource("1_vbpyf")
+
+[node name="RocketSPR" type="Sprite2D" parent="."]
+texture_filter = 1
+position = Vector2(5.684342e-14, -1.3552527e-20)
+scale = Vector2(20, 20)
+texture = ExtResource("2_vbpyf")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="."]
+libraries = {
+&"": SubResource("AnimationLibrary_yhbkl")
+}

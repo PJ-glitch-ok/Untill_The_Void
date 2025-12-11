@@ -1,0 +1,27 @@
+[gd_scene load_steps=4 format=3 uid="uid://wp2wgrpofpfy"]
+
+[ext_resource type="Texture2D" uid="uid://dn1r5645gl05n" path="res://Assets/BETA_fire_particle.png" id="1_6cs4j"]
+[ext_resource type="Texture2D" uid="uid://jgj4kilij0g8" path="res://Assets/BETA_laser2.png" id="1_c5qpu"]
+[ext_resource type="Script" uid="uid://becq6ytv4rmme" path="res://particle_fire.gd" id="2_gy0xh"]
+
+[node name="blast_particle" type="Sprite2D"]
+self_modulate = Color(0.39215687, 0.8784314, 0.8980392, 1)
+show_behind_parent = true
+z_index = 1
+texture_filter = 1
+scale = Vector2(2.5, 2.5)
+texture = ExtResource("1_c5qpu")
+script = ExtResource("2_gy0xh")
+fade_speed = 0.1
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+visible = false
+position = Vector2(4.9342103, -2.4305556)
+rotation = -0.7853982
+texture = ExtResource("1_6cs4j")
+
+[node name="Sprite2D2" type="Sprite2D" parent="."]
+visible = false
+position = Vector2(-4.93421, -1.9097226)
+rotation = -2.3561945
+texture = ExtResource("1_6cs4j")

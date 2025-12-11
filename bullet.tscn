@@ -1,0 +1,46 @@
+[gd_scene load_steps=5 format=3 uid="uid://dwyctxcbuv2up"]
+
+[ext_resource type="Script" uid="uid://cwnqocjg3256e" path="res://bullet.gd" id="1_v8qja"]
+[ext_resource type="Texture2D" uid="uid://jgj4kilij0g8" path="res://Assets/BETA_laser2.png" id="2_v8qja"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_t4vbm"]
+size = Vector2(8.28125, 8.375)
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_v8qja"]
+radius = 5.000002
+height = 10.312504
+
+[node name="BULLET" type="CharacterBody2D"]
+scale = Vector2(0.36000004, 0.39999998)
+script = ExtResource("1_v8qja")
+
+[node name="hitbox" type="CollisionShape2D" parent="."]
+position = Vector2(-9.094947e-13, -9.536743e-07)
+scale = Vector2(9.999999, 9.999999)
+shape = SubResource("RectangleShape2D_t4vbm")
+debug_color = Color(0.41034347, 0.51438665, 0.85033804, 0.41960785)
+
+[node name="BULLETspr" type="Sprite2D" parent="."]
+self_modulate = Color(0.39215687, 0.8784314, 0.8980392, 1)
+texture_filter = 1
+position = Vector2(2.7777777, -2.5000005)
+scale = Vector2(7, 7)
+texture = ExtResource("2_v8qja")
+
+[node name="Despawntimer" type="Timer" parent="."]
+wait_time = 4.6240000000000006
+
+[node name="detector" type="Area2D" parent="."]
+
+[node name="detectorhitbox" type="CollisionShape2D" parent="detector"]
+position = Vector2(-7.6293945e-06, -1.5258789e-05)
+scale = Vector2(9.999999, 9.999999)
+shape = SubResource("CapsuleShape2D_v8qja")
+debug_color = Color(0.41034347, 0.51438665, 0.85033804, 0.41960785)
+
+[node name="RemoteTransform2D" type="RemoteTransform2D" parent="."]
+scale = Vector2(2.1575909, 1.153287)
+update_rotation = false
+update_scale = false
+
+[connection signal="timeout" from="Despawntimer" to="." method="_on_despawntimer_timeout"]

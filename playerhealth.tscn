@@ -1,0 +1,129 @@
+[gd_scene load_steps=12 format=3 uid="uid://cssak61tp2ftd"]
+
+[ext_resource type="FontFile" uid="uid://5c25ciavc6pj" path="res://Fonts_spacegame/Micro_5/Micro5-Regular.ttf" id="1_vjbk0"]
+[ext_resource type="FontFile" uid="uid://duy7jpl6qk5xk" path="res://Fonts_spacegame/Tiny5/Tiny5-Regular.ttf" id="3_fywxv"]
+[ext_resource type="FontFile" uid="uid://m7m372dfvps" path="res://Fonts_spacegame/Bytesized/Bytesized-Regular.ttf" id="4_yewth"]
+[ext_resource type="Texture2D" uid="uid://jiyqonwjciul" path="res://Assets/BETAhealthbar_bg4.png" id="5_fywxv"]
+[ext_resource type="Texture2D" uid="uid://s0uxlsxugeng" path="res://Assets/BETAhealthbar_fill4.png" id="6_yewth"]
+[ext_resource type="Script" uid="uid://csnt2hxpanlhb" path="res://health_percentage.gd" id="7_yewth"]
+[ext_resource type="FontFile" uid="uid://oyooxr4tuloq" path="res://Fonts_spacegame/Jersey_20/Jersey20-Regular.ttf" id="8_lmxcf"]
+
+[sub_resource type="Theme" id="Theme_vjbk0"]
+default_base_scale = 1.64
+default_font_size = 30
+Label/font_sizes/font_size = 18
+Label/fonts/font = ExtResource("1_vjbk0")
+
+[sub_resource type="Theme" id="Theme_lmxcf"]
+Label/font_sizes/font_size = 34
+Label/fonts/font = ExtResource("3_fywxv")
+
+[sub_resource type="Theme" id="Theme_p3up7"]
+Label/font_sizes/font_size = 24
+Label/fonts/font = ExtResource("4_yewth")
+
+[sub_resource type="Theme" id="Theme_yewth"]
+
+[node name="Playerhealth" type="Control"]
+layout_mode = 3
+anchor_right = 0.828125
+anchor_bottom = 0.67746913
+grow_horizontal = 2
+grow_vertical = 2
+metadata/_edit_use_anchors_ = true
+
+[node name="TextureProgressBar2" type="TextureProgressBar" parent="."]
+texture_filter = 1
+layout_mode = 1
+anchors_preset = -1
+anchor_left = -0.14274317
+anchor_top = 0.19600001
+anchor_right = -0.051320314
+anchor_bottom = 0.21889475
+offset_left = -234.82304
+offset_top = 32.955994
+offset_right = -181.14603
+offset_bottom = 32.77999
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(11.128901, 30.627905)
+theme = SubResource("Theme_vjbk0")
+step = 0.01
+value = 100.0
+nine_patch_stretch = true
+stretch_margin_left = 1
+stretch_margin_right = 1
+texture_under = ExtResource("5_fywxv")
+texture_progress = ExtResource("6_yewth")
+texture_progress_offset = Vector2(-0.03, 0)
+tint_under = Color(0.9691369, 0.9691369, 0.9691368, 1)
+tint_over = Color(0.043039158, 0.04303915, 0.04303915, 1)
+tint_progress = Color(0.9779369, 0.97793704, 0.9779369, 1)
+metadata/_edit_use_anchors_ = true
+
+[node name="Label" type="Label" parent="TextureProgressBar2"]
+visible = false
+texture_filter = 1
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.16000001
+anchor_top = 0.347
+anchor_right = 0.84900004
+anchor_bottom = 0.6825387
+offset_left = 0.033843994
+offset_top = -0.015246391
+offset_right = -16.464157
+offset_bottom = 59.78575
+scale = Vector2(1.4106619, 0.14592674)
+theme = SubResource("Theme_lmxcf")
+horizontal_alignment = 1
+metadata/_edit_use_anchors_ = true
+
+[node name="health_percentage" type="Label" parent="TextureProgressBar2"]
+visible = false
+texture_filter = 1
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.3474909
+anchor_top = 0.2408717
+anchor_right = 0.62843627
+anchor_bottom = 1.188198
+offset_left = -3.486538
+offset_top = -0.551334
+offset_right = 1.8774796
+offset_bottom = 20.09402
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(1.052429, 0.2757662)
+theme = SubResource("Theme_p3up7")
+theme_override_colors/font_color = Color(0.1728327, 0.17283267, 0.17283267, 1)
+theme_override_fonts/font = ExtResource("8_lmxcf")
+theme_override_font_sizes/font_size = 10
+text = "90%"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="low_hp_indicator" type="Label" parent="."]
+texture_filter = 1
+layout_mode = 1
+anchors_preset = -1
+anchor_left = -0.24213837
+anchor_top = 0.5079727
+anchor_right = 1.4014676
+anchor_bottom = 1.0911162
+offset_top = -1.5258789e-05
+grow_horizontal = 2
+grow_vertical = 2
+theme = SubResource("Theme_yewth")
+theme_override_colors/font_color = Color(0.2, 1, 1, 1)
+theme_override_colors/font_outline_color = Color(1, 1, 1, 1)
+theme_override_fonts/font = ExtResource("1_vjbk0")
+theme_override_font_sizes/font_size = 85
+text = "DEFENCE IS LOW!"
+horizontal_alignment = 1
+script = ExtResource("7_yewth")
+metadata/_edit_use_anchors_ = true
+
+[node name="indication_flash" type="Timer" parent="low_hp_indicator"]
+
+[connection signal="timeout" from="low_hp_indicator/indication_flash" to="low_hp_indicator" method="_on_indication_flash_timeout"]

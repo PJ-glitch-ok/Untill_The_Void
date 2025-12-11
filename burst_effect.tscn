@@ -1,0 +1,362 @@
+[gd_scene load_steps=8 format=3 uid="uid://cm07u7yvqd06i"]
+
+[ext_resource type="Script" uid="uid://c28hupjkqqs40" path="res://burst_effect.gd" id="1_xhbce"]
+[ext_resource type="Texture2D" uid="uid://jgj4kilij0g8" path="res://Assets/BETA_laser2.png" id="2_jhbl5"]
+[ext_resource type="Script" uid="uid://5shaaekc5e0g" path="res://burst_p_1.gd" id="3_jhbl5"]
+
+[sub_resource type="Animation" id="Animation_jhbl5"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Burstparticles_holder/BurstP_1:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(-29, 20)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Burstparticles_holder:position")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(0, 0)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath(".:position")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(0, 0)]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("Burstparticles_holder/BurstP_1:rotation")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [0.0]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("Burstparticles_holder/BurstP_1:scale")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(2, 2)]
+}
+tracks/5/type = "value"
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/path = NodePath("Burstparticles_holder:rotation")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [0.0]
+}
+tracks/6/type = "value"
+tracks/6/imported = false
+tracks/6/enabled = true
+tracks/6/path = NodePath("Burstparticles_holder:scale")
+tracks/6/interp = 1
+tracks/6/loop_wrap = true
+tracks/6/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(0.25, 0.25)]
+}
+tracks/7/type = "value"
+tracks/7/imported = false
+tracks/7/enabled = true
+tracks/7/path = NodePath(".:rotation")
+tracks/7/interp = 1
+tracks/7/loop_wrap = true
+tracks/7/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [0.0]
+}
+tracks/8/type = "value"
+tracks/8/imported = false
+tracks/8/enabled = true
+tracks/8/path = NodePath(".:scale")
+tracks/8/interp = 1
+tracks/8/loop_wrap = true
+tracks/8/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(3.9723222, 3.0541408)]
+}
+
+[sub_resource type="Animation" id="Animation_xhbce"]
+resource_name = "Testing"
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Burstparticles_holder/BurstP_1:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.08, 0.18, 0.31, 0.4),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1),
+"update": 0,
+"values": [Vector2(-29, 20), Vector2(-40, 35), Vector2(-49, 85), Vector2(-65, 106), Vector2(-78, 135)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Burstparticles_holder:position")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.08, 0.18, 0.31, 0.4),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1),
+"update": 0,
+"values": [Vector2(0, 0), Vector2(0, 0), Vector2(0, 0), Vector2(0, 0), Vector2(0, 0)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath(".:position")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0, 0.08, 0.18, 0.31, 0.4),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1),
+"update": 0,
+"values": [Vector2(0, 0), Vector2(0, 0), Vector2(0, 0), Vector2(0, 0), Vector2(0, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_t7e32"]
+resource_name = "Testing2"
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Burstparticles_holder/BurstP_1:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.09, 0.21),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Vector2(0, 28.813343), Vector2(0, 47.1491), Vector2(0, 65.48486)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Burstparticles_holder/BurstP_1:rotation")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.09, 0.21),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [0.0, 0.0, 0.0]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("Burstparticles_holder/BurstP_1:scale")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0, 0.09, 0.21),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Vector2(2, 2), Vector2(2, 2), Vector2(2, 2)]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("Burstparticles_holder:position")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0, 0.09, 0.21),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Vector2(0, 0), Vector2(0, 0), Vector2(0, 0)]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("Burstparticles_holder:rotation")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0, 0.09, 0.21),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [0.0, 0.0, 0.0]
+}
+tracks/5/type = "value"
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/path = NodePath("Burstparticles_holder:scale")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/keys = {
+"times": PackedFloat32Array(0, 0.09, 0.21),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Vector2(0.25, 0.25), Vector2(0.25, 0.25), Vector2(0.25, 0.25)]
+}
+tracks/6/type = "value"
+tracks/6/imported = false
+tracks/6/enabled = true
+tracks/6/path = NodePath(".:position")
+tracks/6/interp = 1
+tracks/6/loop_wrap = true
+tracks/6/keys = {
+"times": PackedFloat32Array(0, 0.09, 0.21),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Vector2(0, 0), Vector2(0, 0), Vector2(0, 0)]
+}
+tracks/7/type = "value"
+tracks/7/imported = false
+tracks/7/enabled = true
+tracks/7/path = NodePath(".:rotation")
+tracks/7/interp = 1
+tracks/7/loop_wrap = true
+tracks/7/keys = {
+"times": PackedFloat32Array(0, 0.09, 0.21),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [0.0, 0.0, 0.0]
+}
+tracks/8/type = "value"
+tracks/8/imported = false
+tracks/8/enabled = true
+tracks/8/path = NodePath(".:scale")
+tracks/8/interp = 1
+tracks/8/loop_wrap = true
+tracks/8/keys = {
+"times": PackedFloat32Array(0, 0.09, 0.21),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Vector2(3.9723222, 3.0541408), Vector2(3.9723222, 3.0541408), Vector2(3.9723222, 3.0541408)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_t7e32"]
+_data = {
+&"RESET": SubResource("Animation_jhbl5"),
+&"Testing": SubResource("Animation_xhbce"),
+&"Testing2": SubResource("Animation_t7e32")
+}
+
+[node name="Burst_Effect" type="Node2D"]
+self_modulate = Color(0.39215687, 0.8784314, 0.8980392, 1)
+texture_filter = 1
+scale = Vector2(3.9723222, 3.0541408)
+script = ExtResource("1_xhbce")
+
+[node name="Burstparticles_holder" type="Node2D" parent="."]
+self_modulate = Color(0.39215687, 0.8784314, 0.8980392, 1)
+texture_filter = 1
+scale = Vector2(0.25, 0.25)
+
+[node name="BurstP_1" type="Sprite2D" parent="Burstparticles_holder"]
+self_modulate = Color(0.39215687, 0.8784314, 0.8980392, 1)
+texture_filter = 1
+position = Vector2(-29, 20)
+scale = Vector2(2, 2)
+texture = ExtResource("2_jhbl5")
+script = ExtResource("3_jhbl5")
+
+[node name="BurstP_2" type="Sprite2D" parent="Burstparticles_holder"]
+self_modulate = Color(0.39215687, 0.8784314, 0.8980392, 1)
+texture_filter = 1
+position = Vector2(0, -1.1368684e-13)
+rotation = -0.7853982
+scale = Vector2(7, 8.199)
+texture = ExtResource("2_jhbl5")
+script = ExtResource("3_jhbl5")
+
+[node name="BurstP_3" type="Sprite2D" parent="Burstparticles_holder"]
+self_modulate = Color(0.39215687, 0.8784314, 0.8980392, 1)
+texture_filter = 1
+position = Vector2(0, -1.1368684e-13)
+rotation = 0.5235988
+scale = Vector2(7, 8.199)
+texture = ExtResource("2_jhbl5")
+script = ExtResource("3_jhbl5")
+
+[node name="BurstP_4" type="Sprite2D" parent="Burstparticles_holder"]
+self_modulate = Color(0.39215687, 0.8784314, 0.8980392, 1)
+texture_filter = 1
+position = Vector2(0, -1.1368684e-13)
+rotation = 2.0943952
+scale = Vector2(7, 8.199)
+texture = ExtResource("2_jhbl5")
+script = ExtResource("3_jhbl5")
+
+[node name="BurstP_5" type="Sprite2D" parent="Burstparticles_holder"]
+self_modulate = Color(0.39215687, 0.8784314, 0.8980392, 1)
+texture_filter = 1
+position = Vector2(0, -1.1368684e-13)
+rotation = -2.6179938
+scale = Vector2(7, 8.199)
+texture = ExtResource("2_jhbl5")
+script = ExtResource("3_jhbl5")
+
+[node name="BurstP_6" type="Sprite2D" parent="Burstparticles_holder"]
+self_modulate = Color(0.39215687, 0.8784314, 0.8980392, 1)
+texture_filter = 1
+position = Vector2(0, -1.1368684e-13)
+rotation = 3.1415927
+scale = Vector2(7, 8.199)
+texture = ExtResource("2_jhbl5")
+script = ExtResource("3_jhbl5")
+
+[node name="BurstP_7" type="Sprite2D" parent="Burstparticles_holder"]
+self_modulate = Color(0.39215687, 0.8784314, 0.8980392, 1)
+texture_filter = 1
+position = Vector2(0, -1.1368684e-13)
+rotation = 1.5707964
+scale = Vector2(7, 8.199)
+texture = ExtResource("2_jhbl5")
+script = ExtResource("3_jhbl5")
+
+[node name="BurstP_8" type="Sprite2D" parent="Burstparticles_holder"]
+self_modulate = Color(0.39215687, 0.8784314, 0.8980392, 1)
+texture_filter = 1
+position = Vector2(0, -6.7762636e-21)
+rotation = 4.712389
+scale = Vector2(7, 8.199)
+texture = ExtResource("2_jhbl5")
+script = ExtResource("3_jhbl5")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="."]
+libraries = {
+&"": SubResource("AnimationLibrary_t7e32")
+}
+
+[connection signal="animation_finished" from="AnimationPlayer" to="." method="_on_animation_player_animation_finished"]

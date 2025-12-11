@@ -1,0 +1,52 @@
+[gd_scene load_steps=6 format=3 uid="uid://cw4qb44i4fpcf"]
+
+[ext_resource type="PackedScene" uid="uid://bd7sfcguco5w0" path="res://ship_node.tscn" id="1_ns3nd"]
+[ext_resource type="Script" uid="uid://co2nqh8pa087n" path="res://PLAYER.gd" id="1_psset"]
+[ext_resource type="Script" uid="uid://c7085kmne316o" path="res://camera_2d.gd" id="3_jx2rs"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_psset"]
+size = Vector2(71, 150)
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_psset"]
+radius = 46.0
+height = 206.0
+
+[node name="SpaceShip" type="CharacterBody2D"]
+visibility_layer = 2
+collision_layer = 2
+collision_mask = 2
+script = ExtResource("1_psset")
+Max_timer = 50.0
+bullet_speed = 317.0
+bullet_despawn_time = 8.5
+
+[node name="ShipNode" parent="." instance=ExtResource("1_ns3nd")]
+position = Vector2(0, -3)
+
+[node name="hitbox" type="CollisionShape2D" parent="."]
+shape = SubResource("RectangleShape2D_psset")
+debug_color = Color(0.4833119, 0.5027994, 0.8018342, 0.41960785)
+
+[node name="Camera2D" type="Camera2D" parent="."]
+position = Vector2(0, -3)
+scale = Vector2(0.87999964, 1)
+zoom = Vector2(0.3, 0.3)
+limit_bottom = 20010023
+position_smoothing_speed = 130.0
+rotation_smoothing_speed = 70.0
+script = ExtResource("3_jx2rs")
+
+[node name="bullet_spawner" type="Marker2D" parent="."]
+position = Vector2(0, -103)
+
+[node name="BlastOff_starter" type="Marker2D" parent="."]
+position = Vector2(0, 135)
+
+[node name="Player_area" type="Area2D" parent="."]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Player_area"]
+shape = SubResource("CapsuleShape2D_psset")
+
+[node name="stun_time" type="Timer" parent="."]
+
+[connection signal="timeout" from="stun_time" to="." method="_on_stun_time_timeout"]
